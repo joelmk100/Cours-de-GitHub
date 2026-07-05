@@ -1,2 +1,6 @@
 print("Bonjour GitHub 🚀")
 print("Deuxième version du programme")
+print("Version en developpement")
+print("Fonctionnalite dev : mode avancé activé")
+print("version fusionnée")
+print("Bienvenue dans la version 2")
